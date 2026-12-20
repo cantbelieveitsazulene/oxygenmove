@@ -28,3 +28,12 @@ You can leave the app running on your watch and come back to it without it break
 - [Patched firmware](/firmware) *(tested on: `1.0.1.77-wp3.2`)* and the [App Loader](/firmware) *(tested on: `2026-12-19-d9dd88d`)* for the CMF Watch 3 Pro.
 - **The receiver Python script** running on your Windows PC (uses a simple CLI—no pairing dialog required).
 - **Bluetooth** turned **off** on your phone and **on** on your PC receiver.
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
+
+## Credits
+
+**[fmc-reader](https://github.com/lavafrai/fmc-reader)**: For the file structure.
+**The FMC-CMF modding community**: For letting this app exist.
