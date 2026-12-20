@@ -36,4 +36,5 @@ This project is licensed under the [GNU General Public License v3.0](LICENSE).
 ## Credits
 
 **[fmc-reader](https://github.com/lavafrai/fmc-reader)**: For the file structure.
-**The FMC-CMF modding community**: For letting this app exist.
+
+**[The FMC-CMF modding community](https://fmc.tools/community)**: For letting this app exist.
