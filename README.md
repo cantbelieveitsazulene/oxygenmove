@@ -1,7 +1,7 @@
 # oxygenmove
 
 > [!IMPORTANT]
-> HEY!! This app is vibe-coded btw, I don't want people thinking I made this by hand as I only know the rust basics, check out my NON-VIBECODED project, [TaskTile!](https://github.com/cantbelieveitsazulene/TaskTile)
+> HEY!! This app is vibe-coded btw, I don't want people thinking I made this by hand as I only know the rust basics, check out my NON-VIBECODED project, [TaskTile!](https://github.com/icantbelieveitsazulene/TaskTile)
 
 
 A simple, intuitive Air Mouse app that lets you control your PC with your hand.
